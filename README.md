@@ -9,6 +9,7 @@ organization. It is a documentation repository, not an agent, scanner or deploym
 |---|---|
 | [`SECURITY.md`](SECURITY.md) | The existing Stichting SAAF vulnerability disclosure policy. Its stated scope covers SAAF repositories without their own security policy. Use its private reporting route for weaknesses; never post secret values or real audit evidence in a public issue. |
 | [Standard proposal form](.github/PULL_REQUEST_TEMPLATE/standard-proposal.md) | A short proposal for changing, adding or combining standards, with evidence, a check and the cost for maintainers. Its workshop/session references remain part of the existing form. A proposal is not an adopted standard. |
+| [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md) | Review criteria for these shared files. |
 
 The nine standards themselves are maintained in the
 [main repository's quality standards](https://github.com/SAAF-Project/SAAF-Project/blob/main/docs/conventions/quality-standards.md).
@@ -32,9 +33,13 @@ not in a public organization-wide inventory.
 
 ## Evidence and remaining limits
 
-[`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md) records review criteria for these shared
-files. No executable component, dependency, test suite or CI is invented for this
-index. Actual inheritance, mailbox operation, response times, accepted ownership
-and the effect of any future policy change require separate verification.
+`AUDIT-CRITERIA.md` records review criteria for these shared files. The Community
+documentation workflow checks the links to tracked files in the opening Published
+documents table on pull requests. Keep each direct link in the first column with
+a label containing a letter or number, and keep the introduction in plain prose.
+Run the same check locally with
+`python3 scripts/check_community_links.py`. Reviewers still confirm the meaning
+of changes. Actual inheritance, mailbox operation, response times, accepted
+ownership and the effect of future policy changes require separate verification.
 The current index preserves both existing files byte for byte and does not grant
 a new license or change the security policy's commitments.
