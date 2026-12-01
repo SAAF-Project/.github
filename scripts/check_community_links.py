@@ -45,16 +45,17 @@ def main():
 
     links = declared_links(index.read_text(encoding='utf-8'))
     problems = []
-    for target in REQUIRED_TARGETS:
+    for target in sorted(links):
         file = REPOSITORY / target
         if target.encode() not in tracked or not file.is_file() or file.resolve() != file:
             problems.append(f'{target} must be a tracked file.')
+    for target in REQUIRED_TARGETS:
         if target not in links:
             problems.append(f'README.md Published documents table needs a link to {target}.')
     if problems:
         print('\n'.join(problems))
         return 1
-    print(f'Community links: verified all {len(REQUIRED_TARGETS)} tracked destinations.')
+    print(f'Community links: verified all {len(links)} tracked destinations.')
     return 0
 
 
