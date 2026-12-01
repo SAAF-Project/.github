@@ -25,10 +25,11 @@ def declared_links(text):
     if start is None:
         return set()
     targets = set()
-    for line in text[start.end():].splitlines():
-        if not line.strip():
+    for line in text[start.end():].split('\n'):
+        line = line.strip(' \t')
+        if not line:
             break
-        row = TABLE_ROW.fullmatch(line.strip())
+        row = TABLE_ROW.fullmatch(line)
         if row is None or not any(char.isalnum() for char in row['label']):
             return set()
         targets.add(row['target'].removeprefix('./'))

@@ -94,3 +94,8 @@ class CommunityLinkTests(unittest.TestCase):
                 status, output = self.run_check(extra_row=row)
                 self.assertEqual(status, 1)
                 self.assertIn("GUIDE.md must be a tracked file", output)
+
+    def test_only_a_physical_blank_line_ends_the_table(self):
+        extra_rows = "\u2028\u2028\n| [Guide](GUIDE.md) | Fixture. |\n"
+        status, _ = self.run_check(extra_row=extra_rows)
+        self.assertEqual(status, 1)
