@@ -14,8 +14,8 @@ TABLE_START = re.compile(
     r'## Published documents\n\n\| File \| Purpose \|\n\| *--- *\| *--- *\|\n'
 )
 TABLE_ROW = re.compile(
-    r'\| \[(?P<label>`[A-Za-z0-9._ -]+`|[A-Za-z0-9._ -]+)\]'
-    r'\((?P<target>[A-Za-z0-9._/-]+)\) \| [^|<>\n]+ \|'
+    r'(?:\|[ \t]*)?\[(?P<label>`[A-Za-z0-9._ -]+`|[A-Za-z0-9._ -]+)\]'
+    r'\((?P<target>[A-Za-z0-9._/-]+)\)[ \t]*\|[ \t]*[^|<>\n]+\|?'
 )
 
 
@@ -25,10 +25,10 @@ def declared_links(text):
     if start is None:
         return set()
     targets = set()
-    for line in text[start.end():].split('\n'):
-        if not line.startswith('|'):
+    for line in text[start.end():].splitlines():
+        if not line.strip():
             break
-        row = TABLE_ROW.fullmatch(line)
+        row = TABLE_ROW.fullmatch(line.strip())
         if row is None or not any(char.isalnum() for char in row['label']):
             return set()
         targets.add(row['target'].removeprefix('./'))

@@ -34,11 +34,11 @@ not in a public organization-wide inventory.
 ## Evidence and remaining limits
 
 `AUDIT-CRITERIA.md` records review criteria for these shared files. The Community
-documentation workflow checks every distinct destination in the opening Published
-documents table on pull requests. Each destination must be a tracked local file.
-Keep each direct link in the first column with a label containing a letter or
-number, and keep the introduction in plain prose. External links elsewhere in the
-README are reviewed separately.
+documentation workflow checks each distinct document destination declared in the
+first column of the opening Published documents table. Each destination must be
+a tracked local file. Use a label containing a letter or number, keep the
+introduction in plain prose, and leave a blank line after the table. External links
+elsewhere in the README are reviewed separately.
 Run the same check locally with
 `python3 scripts/check_community_links.py`. Reviewers still confirm the meaning
 of changes. Actual inheritance, mailbox operation, response times, accepted

@@ -36,10 +36,10 @@ class CommunityLinkTests(unittest.TestCase):
         subprocess.run(["git", "-c", "core.hooksPath=/dev/null", *args],
                        cwd=self.repository, check=True, capture_output=True)
 
-    def run_check(self, targets=check.REQUIRED_TARGETS, malformed_row=""):
+    def run_check(self, targets=check.REQUIRED_TARGETS, extra_row=""):
         rows = [f"| [Document]({target}) | Fixture. |\n" for target in targets]
         readme = self.repository / "README.md"
-        readme.write_text(TABLE_HEADING + "".join(rows) + malformed_row, encoding="utf-8")
+        readme.write_text(TABLE_HEADING + "".join(rows) + extra_row, encoding="utf-8")
         self.git("add", "--", "README.md")
         output = io.StringIO()
         with patch.object(check, "REPOSITORY", self.repository), contextlib.redirect_stdout(output):
@@ -57,7 +57,7 @@ class CommunityLinkTests(unittest.TestCase):
         self.assertIn("needs a link to AUDIT-CRITERIA.md", output)
 
     def test_malformed_row_fails(self):
-        status, output = self.run_check(malformed_row="| Document without a link | Fixture. |\n")
+        status, output = self.run_check(extra_row="| Document without a link | Fixture. |\n")
         self.assertEqual(status, 1)
         self.assertIn("needs a link to SECURITY.md", output)
 
@@ -84,3 +84,13 @@ class CommunityLinkTests(unittest.TestCase):
         status, output = self.run_check((*check.REQUIRED_TARGETS, file.name))
         self.assertEqual(status, 1)
         self.assertIn("GUIDE.md must be a tracked file", output)
+
+    def test_table_row_spacing_cannot_skip_a_destination_check(self):
+        rows = ("  | [Guide](GUIDE.md) | Fixture. |\n",
+                "[Guide](GUIDE.md) | Fixture.\n",
+                "|[Guide](GUIDE.md)|Fixture.|\n")
+        for row in rows:
+            with self.subTest(row=row):
+                status, output = self.run_check(extra_row=row)
+                self.assertEqual(status, 1)
+                self.assertIn("GUIDE.md must be a tracked file", output)
