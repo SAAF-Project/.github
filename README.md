@@ -17,6 +17,14 @@ Their reference implementation belongs in the
 [agent template](https://github.com/SAAF-Project/agent-template).
 This repository links to those sources instead of maintaining another copy.
 
+## Contributing across SAAF
+
+For an improvement to an agent, tool or document, start with the repository
+that maintains it. Follow the contribution instructions in that repository's
+README and link the existing issue or pull request if one already covers the
+work. Use the proposal form above for changes to a SAAF standard. Use the
+private reporting route in SECURITY.md for a suspected vulnerability.
+
 ## Maintaining these files
 
 Describe the concrete problem and source evidence in a pull request. For changes
