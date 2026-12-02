@@ -51,5 +51,18 @@ Run the same check locally with
 `python3 scripts/check_community_links.py`. Reviewers still confirm the meaning
 of changes. Actual inheritance, mailbox operation, response times, accepted
 ownership and the effect of future policy changes require separate verification.
-The current index preserves both existing files byte for byte and does not grant
-a new license or change the security policy's commitments.
+The community guidance follows the commitments in the linked security policy.
+
+## License
+
+The [MIT License](LICENSE) applies only to the original community index (this
+README), `AUDIT-CRITERIA.md`, and the repository's link checker, tests and CI
+workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
+`.github/PULL_REQUEST_TEMPLATE/standard-proposal.md` is governed by each
+file's applicable terms. Linked repositories and other third-party material
+follow their own licenses. For new SAAF
+repositories intended for open-source release, use the [agent template][mit-template]
+and confirm the copyright holder and contribution scope before publishing.
+Each repository carries its own license.
+
+[mit-template]: https://github.com/SAAF-Project/agent-template
