@@ -55,8 +55,12 @@ The community guidance follows the commitments in the linked security policy.
 
 ## License
 
-The [MIT License](LICENSE) covers the original content of this repository.
-Linked repositories and material follow their own licenses. For new SAAF
+The [MIT License](LICENSE) applies only to the original community index (this
+README), `AUDIT-CRITERIA.md`, and the repository's link checker, tests and CI
+workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
+`.github/PULL_REQUEST_TEMPLATE/standard-proposal.md` is governed by each
+file's applicable terms. Linked repositories and other third-party material
+follow their own licenses. For new SAAF
 repositories intended for open-source release, use the [agent template][mit-template]
 and confirm the copyright holder and contribution scope before publishing.
 Each repository carries its own license.
