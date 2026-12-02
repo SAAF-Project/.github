@@ -51,5 +51,14 @@ Run the same check locally with
 `python3 scripts/check_community_links.py`. Reviewers still confirm the meaning
 of changes. Actual inheritance, mailbox operation, response times, accepted
 ownership and the effect of future policy changes require separate verification.
-The current index preserves both existing files byte for byte and does not grant
-a new license or change the security policy's commitments.
+The community guidance follows the commitments in the linked security policy.
+
+## License
+
+The [MIT License](LICENSE) covers the original content of this repository.
+Linked repositories and material follow their own licenses. For new SAAF
+repositories intended for open-source release, use the [agent template][mit-template]
+and confirm the copyright holder and contribution scope before publishing.
+Each repository carries its own license.
+
+[mit-template]: https://github.com/SAAF-Project/agent-template
