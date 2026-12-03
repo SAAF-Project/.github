@@ -1,7 +1,7 @@
 # SAAF organization community files
 
-This repository holds shared community guidance for the SAAF-Project GitHub
-organization. It is a documentation repository, not an agent, scanner or deployment.
+This documentation repository publishes shared community guidance for the
+SAAF-Project GitHub organization and the checks used to maintain those documents.
 
 ## Published documents
 
@@ -11,19 +11,25 @@ organization. It is a documentation repository, not an agent, scanner or deploym
 | [Standard proposal form](.github/PULL_REQUEST_TEMPLATE/standard-proposal.md) | A short proposal for changing, adding or combining standards, with evidence, a check and the cost for maintainers. Its workshop/session references remain part of the existing form. A proposal is not an adopted standard. |
 | [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md) | Review criteria for these shared files. |
 
-The nine standards themselves are maintained in the
-[main repository's quality standards](https://github.com/SAAF-Project/SAAF-Project/blob/main/docs/conventions/quality-standards.md).
-Their reference implementation belongs in the
-[agent template](https://github.com/SAAF-Project/agent-template).
-This repository links to those sources instead of maintaining another copy.
-
 ## Contributing across SAAF
 
-For an improvement to an agent, tool or document, start with the repository
-that maintains it. Follow the contribution instructions in that repository's
-README and link the existing issue or pull request if one already covers the
-work. Use the proposal form above for changes to a SAAF standard. Use the
-private reporting route in SECURITY.md for a suspected vulnerability.
+1. **Improve an agent, tool or document.** Open the repository that maintains it,
+   follow its contribution instructions and link an existing issue or pull request
+   if it already covers the work.
+2. **Propose a standards change.** Copy the headings from the public
+   [standard proposal form](.github/PULL_REQUEST_TEMPLATE/standard-proposal.md)
+   into the relevant pull request. If you lack access to the standards repository,
+   start in the [public issue tracker](https://github.com/SAAF-Project/.github/issues)
+   for this community repository. Include a publishable example, a way to check
+   the change and its cost for maintainers.
+3. **Report a suspected vulnerability.** Follow the private reporting route in
+   [SECURITY.md](SECURITY.md).
+
+### References for members with repository access
+
+The [nine quality standards][quality-standards] are maintained in the main
+repository. Their reference implementation is in the [agent template][mit-template].
+Both destinations require GitHub access to the corresponding SAAF repository.
 
 ## Maintaining these files
 
@@ -60,9 +66,10 @@ README), `AUDIT-CRITERIA.md`, and the repository's link checker, tests and CI
 workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
 `.github/PULL_REQUEST_TEMPLATE/standard-proposal.md` is governed by each
 file's applicable terms. Linked repositories and other third-party material
-follow their own licenses. For new SAAF
-repositories intended for open-source release, use the [agent template][mit-template]
-and confirm the copyright holder and contribution scope before publishing.
+follow their own licenses. For a new SAAF repository intended for open-source
+release, confirm the copyright holder and contribution scope before publishing.
+The [agent template][mit-template] is the starting point for members with access.
 Each repository carries its own license.
 
+[quality-standards]: https://github.com/SAAF-Project/SAAF-Project/blob/main/docs/conventions/quality-standards.md
 [mit-template]: https://github.com/SAAF-Project/agent-template
