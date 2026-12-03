@@ -59,11 +59,26 @@ of changes. Actual inheritance, mailbox operation, response times, accepted
 ownership and the effect of future policy changes require separate verification.
 The community guidance follows the commitments in the linked security policy.
 
+### Reusable documentation navigation check
+
+The [Documentation navigation workflow](.github/workflows/documentation-navigation.yml)
+checks the tracked `README.md` and `AUDIT-CRITERIA.md` in the calling repository.
+Require at least one resolved local link. The job checks relative file links,
+images and local anchors offline. External URLs are outside this check, as are
+implementation maturity and rights to reuse documents. Call the workflow by its
+full commit SHA from a normal pull-request or default-branch push workflow, with
+read-only `contents` permission and no inherited secrets. The runner downloads
+and verifies a pinned Lychee release before checking links.
+
+AI assisted this documentation check in preparation for the SAAF symposium on
+8 December 2026. Thank you to the contributors who established the existing
+community link checks and review guidance.
+
 ## License
 
 The [MIT License](LICENSE) applies only to the original community index (this
 README), `AUDIT-CRITERIA.md`, and the repository's link checker, tests and CI
-workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
+workflows, including the reusable documentation navigation workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
 `.github/PULL_REQUEST_TEMPLATE/standard-proposal.md` is governed by each
 file's applicable terms. Linked repositories and other third-party material
 follow their own licenses. For a new SAAF repository intended for open-source
