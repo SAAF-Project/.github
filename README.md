@@ -85,7 +85,7 @@ file's applicable terms. Linked repositories and other third-party material
 follow their own licenses. For a new SAAF repository intended for open-source
 release, confirm the copyright holder and contribution scope before publishing.
 The [agent template][mit-template] is the starting point for members with access.
-Each repository carries its own license.
+Record each repository’s applicable terms in its own license file.
 
 [quality-standards]: https://github.com/SAAF-Project/SAAF-Project/blob/main/docs/conventions/quality-standards.md
 [mit-template]: https://github.com/SAAF-Project/agent-template

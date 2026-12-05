@@ -7,10 +7,9 @@ vulnerability reports and sensitive material.
 
 ## Licences and contribution rights
 
-MIT is the default for new SAAF open-source code. Each repository carries its
-own `LICENSE` file, which identifies the scope and applicable terms. Keep
-existing compatible licences, including Apache-2.0 when applicable, and keep
-copyright, attribution and third-party notices with the material they cover.
+MIT is the default for new SAAF open-source code. Record the applicable terms
+and covered paths in a `LICENSE` file in the repository that owns the material.
+Preserve existing licences, copyright, attribution and third-party notices.
 Repository visibility is a separate publishing decision.
 
 By submitting a contribution under the repository's stated licence, confirm
@@ -24,8 +23,8 @@ For a pull request that adds or changes licensing, the maintainer records the
 licence, covered paths or component, source revision, authority and retained
 notices in the review. Existing permissions may be used for their recorded
 scope. Ask the relevant rights holder when the terms or authority are unclear.
-A contribution policy applies to new submissions from its adoption. It does
-not grant new rights over earlier contributions.
+This guidance applies to new submissions from its adoption. Existing
+permissions retain their recorded scope.
 
 Use [the standard proposal form](.github/PULL_REQUEST_TEMPLATE/standard-proposal.md)
 for proposals that change the SAAF standards themselves.
