@@ -10,6 +10,7 @@ SAAF-Project GitHub organization and the checks used to maintain those documents
 | [`SECURITY.md`](SECURITY.md) | The existing Stichting SAAF vulnerability disclosure policy. Its stated scope covers SAAF repositories without their own security policy. Use its private reporting route for weaknesses; never post secret values or real audit evidence in a public issue. |
 | [Standard proposal form](.github/PULL_REQUEST_TEMPLATE/standard-proposal.md) | A short proposal for changing, adding or combining standards, with evidence, a check and the cost for maintainers. Its workshop/session references remain part of the existing form. A proposal is not an adopted standard. |
 | [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md) | Review criteria for these shared files. |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Shared contribution guidance, including repository-specific licences and contribution rights. |
 
 ## Contributing across SAAF
 
@@ -77,14 +78,14 @@ community link checks and review guidance.
 ## License
 
 The [MIT License](LICENSE) applies only to the original community index (this
-README), `AUDIT-CRITERIA.md`, and the repository's link checker, tests and CI
+README), `AUDIT-CRITERIA.md`, the shared `CONTRIBUTING.md`, and the repository's link checker, tests and CI
 workflows, including the reusable documentation navigation workflow. Reuse of the existing Stichting SAAF `SECURITY.md` and
 `.github/PULL_REQUEST_TEMPLATE/standard-proposal.md` is governed by each
 file's applicable terms. Linked repositories and other third-party material
 follow their own licenses. For a new SAAF repository intended for open-source
 release, confirm the copyright holder and contribution scope before publishing.
 The [agent template][mit-template] is the starting point for members with access.
-Each repository carries its own license.
+Record each repository’s applicable terms in its own license file.
 
 [quality-standards]: https://github.com/SAAF-Project/SAAF-Project/blob/main/docs/conventions/quality-standards.md
 [mit-template]: https://github.com/SAAF-Project/agent-template
